@@ -22,9 +22,7 @@ describe('<BlogList />', () => {
   `(
     'blogが$blogCount個のときmin(blogCount, limit)個のBlogItemが描画される',
     ({ blogCount }: { blogCount: number }) => {
-      const blogs = Array.from({ length: blogCount },
-        (_, idx) => Mock.from<Blog>({ url: `https://${idx}` }),
-      )
+      const blogs = Array.from({ length: blogCount }, (_, idx) => Mock.from<Blog>({ url: `https://${idx}` }))
       const { queryAllByTestId } = render(
         <BlogList blogs={blogs} limit={LIMIT} />,
       )

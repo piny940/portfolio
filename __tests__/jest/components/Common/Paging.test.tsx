@@ -17,7 +17,8 @@ describe('<Paging />', () => {
   ${'左寄り'} | ${10} | ${2} | ${[1, 2, 3, 4, 5]}
   ${'右寄り'} | ${10} | ${9} | ${[6, 7, 8, 9, 10]}
 `('現在のページが$nameの場合', (
-    { total, current, items }: { total: number, current: number, items: number[] }) => {
+    { total, current, items }: { total: number, current: number, items: number[] },
+  ) => {
     const props = Mock.from<PagingProps>({ totalPages: total, currentPage: current })
     const component = render(<Paging {...props} />)
 
