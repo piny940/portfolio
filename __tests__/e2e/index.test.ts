@@ -9,7 +9,10 @@ const allPaths = () => {
   const projectPaths = getProjectIdsWithBlog().map(id => `/projects/${id}`)
   const skillPaths = getTechnologies().map(tech => `/skills/${tech.slug}`)
   return [
-    '/', '/projects', '/skills', '/blogs',
+    '/',
+    '/projects',
+    '/skills',
+    '/blogs',
     ...projectPaths,
     ...skillPaths,
   ]
@@ -17,11 +20,9 @@ const allPaths = () => {
 
 test.beforeEach(async ({ context }) => {
   await context.route('https://i.gyazo.com/**/*', route =>
-    route.fulfill({ path: placeholder }),
-  )
+    route.fulfill({ path: placeholder }))
   await context.route('https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/**/*', route =>
-    route.fulfill({ path: placeholder }),
-  )
+    route.fulfill({ path: placeholder }))
 })
 
 allPaths().forEach((path) => {

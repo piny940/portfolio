@@ -143,8 +143,7 @@ const loadContent = (): Content => {
       })
       .map(({ project }) => project),
     blogs: [...blogs].sort((a, b) =>
-      b.publishedAt.localeCompare(a.publishedAt),
-    ),
+      b.publishedAt.localeCompare(a.publishedAt)),
     profile,
     projectIdsWithBlog,
   }
