@@ -235,8 +235,8 @@ importers:
         specifier: 1.65.2
         version: 1.65.2
       '@stylistic/eslint-plugin':
-        specifier: 6.0.2
-        version: 6.0.2(eslint@10.16.0(supports-color@8.1.1))
+        specifier: 6.1.0
+        version: 6.1.0(eslint@10.16.0(supports-color@8.1.1))
       '@testing-library/jest-dom':
         specifier: 8.0.0
         version: 8.0.0(@testing-library/dom@10.4.2)
@@ -1127,8 +1127,8 @@ packages:
   '@sinonjs/fake-timers@15.5.0':
     resolution: {integrity: sha512-i7HpIYIsUmdSTQbtBjs2b3VqMgDsVDWfzVPV3MuUrXVqJNZmzFB8YJeM9SPms2bGg5zg7HvKH31sPS1WoLLRFg==}
 
-  '@stylistic/eslint-plugin@6.0.2':
-    resolution: {integrity: sha512-aIftn55DTbdoUYDj6KnwGJ/CHzgK0eH7lPuNdsh9Fms7wz8s22eTRgQiZUwi8sz/DR8nDAeUh3VonGZx8g/zPw==}
+  '@stylistic/eslint-plugin@6.1.0':
+    resolution: {integrity: sha512-U6X+5shXSFpniAR4Pi4O+ccDxscyky6obXKd+O5P8pGPkGwo4vTdsXynA0ldCi4lwpEPdDLtZbAsci+AnpMvXw==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -4649,7 +4649,7 @@ snapshots:
     dependencies:
       '@sinonjs/commons': 3.0.1
 
-  '@stylistic/eslint-plugin@6.0.2(eslint@10.16.0(supports-color@8.1.1))':
+  '@stylistic/eslint-plugin@6.1.0(eslint@10.16.0(supports-color@8.1.1))':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(supports-color@8.1.1))
       '@typescript-eslint/types': 8.74.0
