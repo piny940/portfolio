@@ -193,7 +193,7 @@ importers:
         version: 5.6.1
       next:
         specifier: 16.5.3
-        version: 16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.109.0)
+        version: 16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -277,8 +277,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       sass:
-        specifier: 1.109.0
-        version: 1.109.0
+        specifier: 2.3.0
+        version: 2.3.0
       serve:
         specifier: 14.2.8
         version: 14.2.8(supports-color@8.1.1)
@@ -3337,8 +3337,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sass@1.109.0:
-    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+  sass@2.3.0:
+    resolution: {integrity: sha512-IGnEzj6u5vQjN/ns19Dafwesz8MuO3t4wXB4GkGKSP033LvGbO6k4ttG+0NUZnLsQCsvd6/S4+1pWL8sZguTtA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -7061,7 +7061,7 @@ snapshots:
 
   negotiator@0.6.5: {}
 
-  next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.109.0):
+  next@16.5.3(@babel/core@7.29.21(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0):
     dependencies:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
@@ -7082,7 +7082,7 @@ snapshots:
       '@next/swc-win32-arm64-msvc': 16.5.3
       '@next/swc-win32-x64-msvc': 16.5.3
       '@playwright/test': 1.66.1
-      sass: 1.109.0
+      sass: 2.3.0
       sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
@@ -7455,7 +7455,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass@1.109.0:
+  sass@2.3.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.2.1
